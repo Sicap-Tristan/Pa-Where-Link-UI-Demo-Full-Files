@@ -1,0 +1,14 @@
+/* Power Pin logo (inline SVG) */
+const LOGO = `<svg viewBox="0 0 200 200" role="img" aria-label="Pa-Where Link logo"><defs>
+<linearGradient id="hlf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B5190"/><stop offset=".55" stop-color="#22356A"/><stop offset="1" stop-color="#1B2A4E"/></linearGradient>
+<linearGradient id="hlb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE29A"/><stop offset=".5" stop-color="#FFC94F"/><stop offset="1" stop-color="#F4B63A"/></linearGradient>
+<radialGradient id="hls" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#0F1A36" stop-opacity=".45"/><stop offset="1" stop-color="#0F1A36" stop-opacity="0"/></radialGradient>
+<linearGradient id="hlh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs><g transform="translate(-5 0)">
+<ellipse cx="108" cy="188" rx="44" ry="8" fill="url(#hls)"/>
+<path d="M100 18C64 18 36 45 36 80c0 45 64 102 64 102s64-57 64-102c0-35-28-62-64-62z" fill="#0F1A36" transform="translate(8.00,8.00)"/><path d="M100 18C64 18 36 45 36 80c0 45 64 102 64 102s64-57 64-102c0-35-28-62-64-62z" fill="#0F1A36" transform="translate(7.00,7.00)"/><path d="M100 18C64 18 36 45 36 80c0 45 64 102 64 102s64-57 64-102c0-35-28-62-64-62z" fill="#0F1A36" transform="translate(6.00,6.00)"/><path d="M100 18C64 18 36 45 36 80c0 45 64 102 64 102s64-57 64-102c0-35-28-62-64-62z" fill="#0F1A36" transform="translate(5.00,5.00)"/><path d="M100 18C64 18 36 45 36 80c0 45 64 102 64 102s64-57 64-102c0-35-28-62-64-62z" fill="#0F1A36" transform="translate(4.00,4.00)"/><path d="M100 18C64 18 36 45 36 80c0 45 64 102 64 102s64-57 64-102c0-35-28-62-64-62z" fill="#0F1A36" transform="translate(3.00,3.00)"/><path d="M100 18C64 18 36 45 36 80c0 45 64 102 64 102s64-57 64-102c0-35-28-62-64-62z" fill="#0F1A36" transform="translate(2.00,2.00)"/><path d="M100 18C64 18 36 45 36 80c0 45 64 102 64 102s64-57 64-102c0-35-28-62-64-62z" fill="#0F1A36" transform="translate(1.00,1.00)"/>
+<path d="M100 18C64 18 36 45 36 80c0 45 64 102 64 102s64-57 64-102c0-35-28-62-64-62z" fill="url(#hlf)"/>
+<path d="M60 52c10-18 28-26 46-26-24 6-38 22-42 40-3 4-6-6-4-14z" fill="url(#hlh)"/>
+<path d="M108 40 72 96h26l-10 48 42-62h-27z" fill="#B07A12" transform="translate(5.00,5.00)"/><path d="M108 40 72 96h26l-10 48 42-62h-27z" fill="#B07A12" transform="translate(4.00,4.00)"/><path d="M108 40 72 96h26l-10 48 42-62h-27z" fill="#B07A12" transform="translate(3.00,3.00)"/><path d="M108 40 72 96h26l-10 48 42-62h-27z" fill="#B07A12" transform="translate(2.00,2.00)"/><path d="M108 40 72 96h26l-10 48 42-62h-27z" fill="#B07A12" transform="translate(1.00,1.00)"/>
+<path d="M108 40 72 96h26l-10 48 42-62h-27z" fill="url(#hlb)"/>
+<path d="M108 40 72 96h6l30-48z" fill="#fff" opacity=".35"/></g></svg>`;

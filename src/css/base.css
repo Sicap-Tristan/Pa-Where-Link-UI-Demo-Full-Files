@@ -1,0 +1,85 @@
+/* Design tokens (brand colors), reset and typography */
+:root {
+  --navy: #1b2a4e;
+  --navy2: #2a3c69;
+  --amber: #f4b63a;
+  --teal: #1a6f6a;
+  --ink: #1a1f2e;
+  --mut: #55607a;
+  --cream: #fff8e7;
+  --line: rgba(27, 42, 78, 0.08);
+  --sat: env(safe-area-inset-top, 0px);
+  --sab: env(safe-area-inset-bottom, 0px);
+  color-scheme: light;
+}
+:root:not([data-theme="light"]) {
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  color-scheme: light;
+}
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+body {
+  font:
+    400 15px/1.45 Poppins,
+    system-ui,
+    sans-serif;
+  color: var(--ink);
+  background: #fffdf7;
+}
+button {
+  font-family: inherit;
+}
+h1,
+h2,
+h3 {
+  font-weight: 700;
+  color: var(--navy);
+  margin: 0;
+}
+h1 {
+  font-size: 24px;
+  line-height: 1.2;
+}
+h2 {
+  font-size: 18px;
+}
+h3 {
+  font-size: 16px;
+  margin: 0;
+}
+p {
+  margin: 0;
+}
+.m {
+  color: var(--mut);
+  font-size: 13px;
+}
+.m2 {
+  opacity: 0.85;
+  font-size: 13px;
+}
+.bg {
+  background:
+    radial-gradient(circle at 92% 0%, rgba(244, 182, 58, 0.32), transparent 40%),
+    radial-gradient(circle at 0% 100%, rgba(26, 111, 106, 0.12), transparent 45%),
+    linear-gradient(175deg, #fffdf7, #fff3d6 60%, #fbe3a8);
+}
+svg.i {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
